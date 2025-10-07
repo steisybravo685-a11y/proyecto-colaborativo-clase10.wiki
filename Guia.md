@@ -20,5 +20,6 @@ CreativeDesign/
 
 
 Navegación:
-👉 [Inicio](https://github.com/steisybravo685-a11y/Wiki-y-pagina/wiki/Inicio)
- |  [Servicios](https://github.com/steisybravo685-a11y/Wiki-y-pagina/wiki/Servicios)
+
+👉 [Servicios](https://github.com/steisybravo685-a11y/proyecto-colaborativo-clase10/wiki/Servicios)
+ | [Inicio](https://github.com/steisybravo685-a11y/proyecto-colaborativo-clase10/wiki/Inicio)
