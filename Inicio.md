@@ -12,5 +12,5 @@ Propósito
 Enlace a las otras secciones de la Wiki
 
 Navegación:
-👉 [Servicios](https://github.com/steisybravo685-a11y/Wiki-y-pagina/wiki/Servicios)
- | [Guia](https://github.com/steisybravo685-a11y/Wiki-y-pagina/wiki/Guia)
+👉 [Servicios](https://github.com/steisybravo685-a11y/proyecto-colaborativo-clase10/wiki/Servicios)
+ | [Guia](https://github.com/steisybravo685-a11y/proyecto-colaborativo-clase10/wiki/Guia)
